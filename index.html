@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بُنّ الدلتا | محمصة بن طازج في الشرقية</title>
+<meta name="description" content="بن محمّص يوميًا وموصّل لباب بيتك. اختَر نوع التحميص واطلب عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Reem+Kufi:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14201f;--bg:#eef2f0;--card:#ffffff;--teal:#0f3d3e;--gold:#e0a100;--muted:#51625f;--line:#cfd9d6}
+@media (prefers-color-scheme:dark){:root{--ink:#e8efed;--bg:#0c1716;--card:#13221f;--teal:#0a2a2b;--muted:#9bb0ac;--line:#25393a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:'Reem Kufi',Cairo,sans-serif;font-size:1.6rem;text-decoration:none}
+nav a{margin-inline-start:20px;text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{background:var(--teal);color:#f2f6f4;border-radius:0 0 32px 32px}
+.hero .wrap{padding-top:10px;padding-bottom:72px}
+.hero header{color:#f2f6f4}
+.hero nav a{color:#b9cdc9}
+.hero nav a:hover{color:#fff}
+h1{font-family:'Reem Kufi',Cairo,sans-serif;font-weight:600;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.15;margin:48px 0 18px;max-width:14ch}
+.hero p{max-width:46ch;color:#c9d8d5;font-size:1.1rem}
+.btn{display:inline-block;margin-top:28px;background:var(--gold);color:#1b1500;padding:12px 28px;border-radius:999px;font-weight:800;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+section{padding:64px 0}
+h2{font-family:'Reem Kufi',Cairo,sans-serif;font-weight:600;font-size:2rem;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.98rem}
+.price{display:block;margin-top:14px;font-weight:800;color:var(--ink)}
+.roast{height:8px;border-radius:99px;background:var(--line);margin-top:14px;overflow:hidden}
+.roast i{display:block;height:100%;background:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s}
+.steps div{counter-increment:s;border-inline-start:3px solid var(--gold);padding-inline-start:16px}
+.steps div::before{content:counter(s);font-weight:800;font-size:1.4rem;color:var(--gold)}
+.contact{background:var(--teal);color:#f2f6f4;border-radius:24px;padding:40px;text-align:center}
+.contact p{color:#c9d8d5;margin:8px 0 0}
+footer{padding:28px 0;color:var(--muted);text-align:center;font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#">بُنّ الدلتا</a>
+      <nav><a href="#products">المنتجات</a><a href="#how">كيف تطلب</a><a href="#contact">تواصل</a></nav>
+    </header>
+    <h1>بن يُحمَّص صباحًا ويصلك مساءً</h1>
+    <p>نحمّص كل دفعة في الشرقية بكميات صغيرة، ونعبّئها يوم التحميص نفسه، لتشرب فنجانًا بنكهته الكاملة.</p>
+    <a class="btn" href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="products">
+    <h2>اختر درجة التحميص</h2>
+    <p class="sub">كل الأنواع متوفرة بالحبوب أو مطحونة حسب طريقة تحضيرك.</p>
+    <div class="grid">
+      <article class="card"><h3>فاتح</h3><p>حموضة خفيفة ونكهة فواكه، مناسب للتحضير بالفلتر.</p><div class="roast"><i style="width:30%"></i></div><span class="price">180 ج / ربع كيلو</span></article>
+      <article class="card"><h3>وسط</h3><p>متوازن ومحبّب للجميع، يصلح للمكنة والموكا بوت.</p><div class="roast"><i style="width:60%"></i></div><span class="price">160 ج / ربع كيلو</span></article>
+      <article class="card"><h3>غامق</h3><p>قوام ثقيل ومرارة محبوبة، للقهوة التركي والإسبريسو.</p><div class="roast"><i style="width:90%"></i></div><span class="price">150 ج / ربع كيلو</span></article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>كيف تطلب</h2>
+    <p class="sub">ثلاث خطوات فقط.</p>
+    <div class="steps">
+      <div><h3>راسلنا</h3><p>أرسل الدرجة والكمية على واتساب.</p></div>
+      <div><h3>نحمّص لك</h3><p>نحضّر طلبك طازجًا في نفس اليوم.</p></div>
+      <div><h3>يصلك</h3><p>توصيل لمدن الشرقية خلال 24 ساعة.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>جاهز لأول فنجان؟</h2>
+      <p>نرد على الرسائل يوميًا من 9 صباحًا حتى 9 مساءً.</p>
+      <a class="btn" href="https://wa.me/201000000000" target="_blank" rel="noopener">ابدأ طلبك الآن</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 بُنّ الدلتا. جميع الحقوق محفوظة.</footer>
+</body>
+</html>
